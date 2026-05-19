@@ -1,0 +1,9 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-12T17:58	baseline	notebooklm-export	-	64.9	baseline	-	初始评估	dry_run
+2026-05-12T17:58	baseline	darwin-skill	-	81.1	baseline	-	初始评估	dry_run
+2026-05-12T18:00	20260512-175800-1	notebooklm-export	64.9	68.4	keep	检查点设计	新增3处🛑检查点	dry_run
+2026-05-12T18:02	20260512-175800-2	notebooklm-export	68.4	70.0	keep	Frontmatter质量	新增8个中文触发词	dry_run
+2026-05-12T18:04	20260512-175800-3	notebooklm-export	70.0	71.5	keep	整体架构	新增TL;DR执行速览	dry_run
+2026-05-12T18:06	20260512-175800-1	darwin-skill	81.1	81.8	keep	检查点设计	3处🛑标记+编号决策选项	dry_run
+2026-05-12T18:08	20260512-175800-2	darwin-skill	81.8	83.3	keep	指令具体性	干跑验证3步流程化	dry_run
+2026-05-12T18:10	20260512-175800-3	darwin-skill	83.3	84.8	keep	整体架构	新增快速导航表	dry_run

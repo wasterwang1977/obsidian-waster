@@ -1,0 +1,34 @@
+# Obsidian 个人配置
+.obsidian/
+.claudian/
+
+# AI 工具内部状态
+.claude/
+.codex/
+
+# 知识库内容（仅本地存在，不跟踪到 git）
+wiki/
+raw/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# MCP Server 运行时
+.agents/servers/obsidian-vault/__pycache__/
+.agents/servers/obsidian-vault/*.pyc
+.agents/servers/obsidian-vault/.venv/
+
+# 大文件（raw/ 中的二进制办公文档）
+raw/**/*.pptx
+raw/**/*.xlsx
+raw/**/*.xls
+raw/**/*.docx
+raw/**/*.doc
+
+# 临时文件
+*.tmp
+*.bak.*
+
+# 外部工具
+tools/tiktok-ads-gmvmax-creative-exporter/

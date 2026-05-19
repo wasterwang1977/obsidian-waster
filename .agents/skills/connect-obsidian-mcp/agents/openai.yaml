@@ -1,0 +1,25 @@
+interface:
+  display_name: "Connect Obsidian MCP"
+  short_description: "Register a local Obsidian vault MCP server with Codex"
+  default_prompt: "Use $connect-obsidian-mcp to connect this Codex install to my local Obsidian knowledge base."
+
+triggers:
+  - "连接 Obsidian"
+  - "connect obsidian"
+  - "注册 MCP"
+  - "register mcp"
+  - "链接知识库"
+  - "link knowledge base"
+  - "obsidian-vault"
+  - "mcp 配置"
+  - "mcp config"
+  - "同步 vault"
+
+tools_required:
+  read:
+    - "Read file"
+  write:
+    - "Write file"
+  mcp:
+    - "wiki_stats"
+    - "wiki_lint"
