@@ -6,9 +6,11 @@
 .claude/
 .codex/
 
-# 知识库内容（仅本地存在，不跟踪到 git）
-wiki/
+# 原始资料（含 Mac 软链，Windows 不可用，不同步）
 raw/
+
+# 操作日志（每台设备操作记录不同，不同步）
+wiki/log.md
 
 # 系统文件
 .DS_Store
